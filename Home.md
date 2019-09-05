@@ -17,3 +17,7 @@
  The Wi-Fi and HomeKit configuration will be reseted. Visit [Setup](https://github.com/HomeKidd/Homekit-WS2812B-controller/wiki/Setup#reset) page for more information.
 <br/>
 <br/>
+
+* The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and cannot be changed. On some ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms.
+<br/>
+<br/>
