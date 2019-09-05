@@ -6,7 +6,8 @@ With Python installed, open a Terminal window and install the latest stable espt
 ```shell
 pip install esptool
 ```
-Note: with some Python installations that command may not work and you’ll receive an error. If that’s the case, try to install esptool.py with:
+
+**Note:** _with some Python installations that command may not work and you’ll receive an error. If that’s the case, try to install esptool.py with:_
 
 
 ```shell
@@ -19,15 +20,16 @@ After installing, you will have esptool.py installed into the default Python exe
 ```shell
 esptool.py
 ```
+
 With esptool.py installed on your computer, you can easily flash your ESP8266 board with the firmware.
 
 ### Bin Files
 
-At first you need to download two bin files rboot.bin and blank_config.bin. The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file. Now connect your device to your FTDI adapter in flash-mode.
+At first you need to download three bin files rboot.bin, blank_config.bin and ledstrip.bin. The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
 
 ### Putting Device Into Flash Mode
 
-To enable ESP8266 firmware flashing GPIO0 pin must be pulled low (aka. GND) before the device is booting. Conversely, for a normal boot, GPIO0 must be pulled high or floating. Start in FLASH MODE
+To enable ESP8266 firmware flashing GPIO0 pin must be pulled low while powering the device. Conversely, for a normal boot, GPIO0 must be pulled high or floating. Start in FLASH MODE
 
 Go to the directory you made where you put the previously downloaded rboot.bin  blank_config.bin files (e.g Downloads)
 
@@ -38,7 +40,7 @@ Open the Terminal app. Click the Finder icon in your dock. Click Go. Click Utili
 cd downloads
 ```
 
-Use esptool.py to flash it in your device. First, erase flash:
+Use esptool.py to flash your device. First we need to erase the flash:
 
 ```shell
 esptool.py erase_flash
@@ -47,9 +49,6 @@ esptool.py erase_flash
 Normally, your ESPPort will be something like /dev/cu.usbserial-`xxxxxx`. Then, set your device in flash-mode again, and flash the new firmware:
 
 ```shell
-esptool.py -p /dev/cu.usbserial-xxxxxx --baud 115200 write_flash -fs 4M -fm dio -ff 40m 0x0000 rboot.bin 0x1000 blank_config.bin
+esptool.py -p /dev/cu.wchusbserial1420 --baud 115200 write_flash -fs 32m -fm dio -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 ledstrip.bin
 ```
 
-```shell
-cd downloads
-```
