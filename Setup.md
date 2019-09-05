@@ -28,13 +28,20 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 # Reset
 
-#### The code has a Reset function in case of something goes wrong. <br/> 
+### Resetting device to factory defaults <br/> 
+The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/><br/>
 
-**Long pressing the button for at least 10sec will reset both Wi-Fi and HomeKit configuration!** After resetting the module, You need to reconfigure Wi-Fi settings and add the accessory to HomeKit again! Resetting the accessory **will not** remove it from the Home app, you need to do it manually after resetting!
+All configured settings has been removed and device is restarting. This removes HomeKit and Wi-Fi settings, and your device will go to Access Point mode next time in order to reconfigure Wi-Fi.
+
+### Reconnecting to Wifi network <br/>
+
+If wifi network becomes unreachable, device will keep searching Wi-Fi automatically until it can connect again when Wi-Fi becomes available.
+
+
  <br/> <br/>
 `If your ESP8266 module doesn't have physical button attached, you can use jumper wires to connect GPIO0 and GND for 10 seconds.`
 <br/>
 <br/>
 
-_**Note:** Before resetting the LED strip will flashing red 3 times, which indicates the start of Reset process!_
+_**Note:** Resetting the accessory **may not** remove it from the Home app, you need to do it manually after resetting! Before resetting the LED strip will flashing red 3 times, which indicates the start of Reset process!_
  <br/> 
