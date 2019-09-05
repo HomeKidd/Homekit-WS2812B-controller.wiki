@@ -25,7 +25,7 @@ With esptool.py installed on your computer, you can easily flash your ESP8266 bo
 
 ### Bin Files
 
-At first you need to download three bin files rboot.bin, blank_config.bin and ledstrip.bin. The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
+At first you need to download three bin files [rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/src/rboot.bin),[blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/src/blank_config.bin) and [ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/src/ledstrip.bin). The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
 
 ### Putting Device Into Flash Mode
 
@@ -51,4 +51,3 @@ Normally, your ESPPort will be something like /dev/cu.usbserial-`xxxxxx`. Then, 
 ```shell
 esptool.py -p /dev/cu.wchusbserial1420 --baud 115200 write_flash -fs 32m -fm dio -ff 40m 0x0 rboot.bin 0x1000 blank_config.bin 0x2000 ledstrip.bin
 ```
-
