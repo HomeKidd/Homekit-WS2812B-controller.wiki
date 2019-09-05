@@ -40,6 +40,8 @@ Open the Terminal app. Click the Finder icon in your dock. Click Go. Click Utili
 cd downloads
 ```
 
+**Note:** _If You using an another library for storing the three .bin files, navigate into that library using ```cd``` command :_
+
 Use esptool.py to flash your device. First we need to erase the flash:
 
 ```shell
