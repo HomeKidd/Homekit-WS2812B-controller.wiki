@@ -13,7 +13,7 @@ The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S 
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
-|  R1   |  10K Ω   |  SMD 0805   |
+|  R1  |  10K Ω   |  SMD 0805   |
 |  R2   |  10K Ω   |  SMD 0805   |
 |  R3   |  10K Ω   |  SMD 0805   |
 | R4   |  10K Ω   |  SMD 0805   |
