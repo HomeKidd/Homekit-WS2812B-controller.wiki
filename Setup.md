@@ -1,11 +1,15 @@
 # Wi-Fi Setup
 
-Work in progress
+_Work in progress_
 
 # HomeKit Setup
 
-Work in progress
+Default  HomeKit code is `021-82-017`.
+
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812b_qrcode.png" width="200"> <br/>
+
+_Work in progress_
 
 # Reset
 
-Work in progress
+_Work in progress_
