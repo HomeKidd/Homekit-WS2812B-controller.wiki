@@ -14,6 +14,6 @@
 
 
 * This code provides a **reset** solution. If something goes wrong, You can reset the module to factory settings!
- The Wi-Fi and HomeKit configuration will be reseted. Visit [Setup](www.github.com/homekidd) page for more information.
+ The Wi-Fi and HomeKit configuration will be reseted. Visit [Setup](https://github.com/HomeKidd/Homekit-WS2812B-controller/wiki/Setup#reset) page for more information.
 <br/>
 <br/>
