@@ -1,14 +1,30 @@
 # Wi-Fi Setup
+You must configure wifi network before adding the accessory to HomeKit. To configure Wi-Fi settings, device generates its own Wi-Fi in AP mode. You must connect to it in order to setup your Wi-Fi network.  <br/>  <br/>  Simply take your iOS device, go to Setting -> Wi-Fi, and search for an SSID called **`HomeKid-`** followed by the module's MAC address and connect to it. For security reasons the AP is **password protected**!  <br/>  <br/> 
+### Default AP password: _`12345678`_ 
+ <br/>   Wait a few seconds until a web appears showing you all Wi-Fi networks that the device has found. Select yours, and enter password then click the **_Join button_**! The module will try to connect the selected Wi-Fi network, this will take a couple of seconds.  <br/>
 
-_Work in progress_
+_**Note:** If the given password is wrong, you can Reset the Wi-fi settings by holding the Reset button for 10sec_
+ <br/> 
+<br/>
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/wifi_setup.jpg" width="450"> <br/> 
 
 # HomeKit Setup
+<br/>
+In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.
 
+<br/><br/>
 Default  HomeKit code is `021-82-017`.
+<br/>
+<br/>
+Also You can scan this HomeKit QR code:
 
+<br/>
 <img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812b_qrcode.png" width="200"> <br/>
 
-_After successful pairing the LED strip will flashing white 3 times!_
+<br/>
+
+_**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
+ <br/> 
 
 # Reset
 
@@ -19,4 +35,6 @@ _After successful pairing the LED strip will flashing white 3 times!_
 `If your ESP8266 module doesn't have physical button attached, you can use jumper wires to connect GPIO0 and GND for 10 seconds.`
 <br/>
 <br/>
-_Before resetting the LED strip will flashing red 3 times, which indicates the start of Reset process!_
+
+_**Note:** Before resetting the LED strip will flashing red 3 times, which indicates the start of Reset process!_
+ <br/> 
