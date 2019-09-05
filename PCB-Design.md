@@ -2,6 +2,10 @@
 I provide You a _simple_ PCB design for ESP8266 boards.
 The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S boards.
 
+#### For PCB manufacturing Gerber files can be downloaded from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip).
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
 
 ## Parts needed
 
