@@ -1,4 +1,5 @@
 # Wi-Fi Setup
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
 You must configure wifi network before adding the accessory to HomeKit. To configure Wi-Fi settings, device generates its own Wi-Fi in AP mode. You must connect to it in order to setup your Wi-Fi network.  <br/>  <br/>  Simply take your iOS device, go to Setting -> Wi-Fi, and search for an SSID called **`HomeKid-`** followed by the module's MAC address and connect to it. For security reasons the AP is **password protected**!  <br/>  <br/> 
 ### Default AP password: _`12345678`_ 
  <br/>   Wait a few seconds until a web appears showing you all Wi-Fi networks that the device has found. Select yours, and enter password then click the **_Join button_**! The module will try to connect the selected Wi-Fi network, this will take a couple of seconds.  <br/>
@@ -9,6 +10,7 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/wifi_setup.jpg" width="450"> <br/> 
 
 # HomeKit Setup
+
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.
 
@@ -49,3 +51,6 @@ If wifi network becomes unreachable, device will keep searching Wi-Fi automatica
 
 _**Note:** Resetting the accessory **may not** remove it from the Home app, you need to do it manually after resetting! Before resetting the LED strip will flashing red 3 times, which indicates the start of Reset process!_
  <br/> 
+<br/>
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
