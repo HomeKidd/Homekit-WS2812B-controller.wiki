@@ -1,5 +1,10 @@
 # Welcome to the  Homekit WS2812B controller wiki!
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
+
+
+------
+
+
 ## Basic information
 ***
 
@@ -21,3 +26,6 @@
 * The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and cannot be changed. On some ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms.
 <br/>
 <br/>
+
+------
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
