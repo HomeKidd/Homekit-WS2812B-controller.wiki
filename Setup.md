@@ -29,9 +29,13 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 # Reset
 
 ### Resetting device to factory defaults <br/> 
-The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/><br/>
+The code has a Reset function in case of something goes wrong. Wait about 5 seconds to allow device to boot completely, and then **long press the button for at least 10sec!** <br/>
 
+_**Note:** Single pressing the same button will toggle the LED strip ON or OFF_
+ <br/><br/>
 All configured settings has been removed and device is restarting. This removes HomeKit and Wi-Fi settings, and your device will go to Access Point mode next time in order to reconfigure Wi-Fi.
+
+
 
 ### Reconnecting to Wifi network <br/>
 
