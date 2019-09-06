@@ -53,7 +53,7 @@ cd downloads
 Use esptool.py to flash your device. First we need to erase the flash:
 
 ```shell
-esptool.py erase_flash
+esptool.py -p /dev/<your_ESPPort> erase_flash
 ```
 
 Normally, your ESPPort will be something like /dev/cu.usbserial-`xxxxxx`. Then, set your device in flash-mode again, and flash the new firmware:
