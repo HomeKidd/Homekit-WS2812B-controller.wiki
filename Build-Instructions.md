@@ -45,6 +45,8 @@ Go to the directory you made where you put the previously downloaded rboot.bin  
 
 Open the Terminal app. Click the Finder icon in your dock. Click Go. Click Utilities. Double-click Terminal. Change to the downloads directory.
 
+You'll need an [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w) for connecting to the ESP8266. If You using a Wemos D1 Mini only needed is a microUSB cable, the Wemos has TTL adapter built-in.
+
 
 ```shell
 cd downloads
