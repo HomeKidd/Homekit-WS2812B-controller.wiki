@@ -7,7 +7,7 @@ You must configure wifi network before adding the accessory to HomeKit. To confi
 _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by holding the Reset button for 10sec_
  <br/> 
 <br/>
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/wifi_setup.jpg" width="450"> <br/> 
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/XS-SpaceGray-P-2.PNG" width="350"> <br/> 
 
 # HomeKit Setup
 
