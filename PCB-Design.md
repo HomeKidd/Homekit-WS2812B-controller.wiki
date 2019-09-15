@@ -6,6 +6,7 @@ These are the parts necessary for this project:
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
 [WS2812B LED strip](http://s.click.aliexpress.com/e/OKwJeTQ)<br/>
+[JST 3 pin female connector](http://s.click.aliexpress.com/e/C8ZBRHjE)<br/>
 [5V 10A power supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/>
 [Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)<br/><br/>
