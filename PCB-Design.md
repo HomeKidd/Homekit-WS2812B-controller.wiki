@@ -5,11 +5,11 @@ These are the parts necessary for this project:
 <br/><br/>
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
+[Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)<br/>
 [WS2812B LED strip](http://s.click.aliexpress.com/e/OKwJeTQ)<br/>
 [JST 3 pin female connector](http://s.click.aliexpress.com/e/C8ZBRHjE)<br/>
-[5V 10A power supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
+[5V 2-10A power supply v1](http://s.click.aliexpress.com/e/bLcZqMhE) or [5V 2-10A power supply v2](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/>
-[Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)<br/><br/>
 
 ## PCB Design
 I've designed a _simple_ PCB design for ESP8266 boards.<br/>
