@@ -21,6 +21,10 @@ The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
 
+## Pinout
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pinout.jpg)
+
 ## Parts needed for PCB
 
 |  Prefix |     Value     |    Package    |
