@@ -44,6 +44,7 @@ The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S 
 |  U1   |  DC adapter   |  5.5x2.1mm jack   |
 |  Reset   |  Tactile Touch Key   |  SMD 6.1x3.7mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
+|  WS2812B   |  JST 3 pin female  | WS2812b connector   |
 
 ------
 
