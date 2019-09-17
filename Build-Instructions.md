@@ -31,9 +31,9 @@ At first you need to download three bin files [rboot.bin](https://github.com/Hom
 
 #### Mirror links: <br/>
 ![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/Homekit-WS2812B-controller?color=yellow&label=Latest%20Release)<br/>
-[rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0/rboot.bin)<br/>
-[blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0/blank_config.bin)<br/>
-[ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0/ledstrip.bin)<br/>
+[rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin)<br/>
+[blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin)<br/>
+[ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/ledstrip.bin)<br/>
 <br/>
 <br/>
 
