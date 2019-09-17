@@ -3,6 +3,7 @@
 
 * ~~Add support for saving state in case of power outage.~~ </br>
 * Add support for WS2812B FX ... just because some of these LED Strip effects looks pretty sick! 🤓 </br>
+* Add OTA support for Over-The-Air updates!
 * More... </br>
 
 
