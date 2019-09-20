@@ -12,7 +12,7 @@ These are the parts necessary for this project:
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/>
 
 ## PCB Design
-I've designed a _simple_ PCB design for ESP8266 boards.<br/>
+I've designed a _simple_ PCB for ESP8266 boards.<br/>
 The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S boards.<br/><br/>
 
 **Note:** _For controlling the LED strip, this module uses `GPIO3` (same pin as `RXD` on Wemos D1 Mini). If You are using Wemos D1 Mini or any ESP8266 board, you **must** have to use a logic level shifter. ESP8266 chips are using `3.3V` logic, but - reference to the WS2812B's datasheet - the LED strip's data line using `5V` logic with minimum of 3.5V. Without the logic level shifter the LED strip may not work properly or could be damaged!_
