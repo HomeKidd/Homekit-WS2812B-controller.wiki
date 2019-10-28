@@ -24,9 +24,6 @@ _`2019-10-10` I've updated the PCB design, now its little smaller and also has t
 
 **Note:** _For controlling the LED strip, this module uses `GPIO3` (same pin as `RXD` on Wemos D1 Mini). If You are using Wemos D1 Mini or any ESP8266 board, you **must** have to use a logic level shifter. ESP8266 chips are using `3.3V` logic, but - reference to the WS2812B's datasheet - the LED strip's data line using `5V` logic with minimum of 3.5V. Without the logic level shifter the LED strip may not work properly or could be damaged!_
 
-❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
-
-#### For PCB manufacturing Gerber files can be downloaded from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip).
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
@@ -64,6 +61,11 @@ _`2019-10-10` I've updated the PCB design, now its little smaller and also has t
 |  Reset   |  Tactile Touch Key   |  SMD 6.1x3.7mm   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  WS2812B   |  JST 3 pin female  | WS2812b connector   |
+
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
+
+
+#### For PCB manufacturing Gerber files can be downloaded from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip).
 
 ------
 
