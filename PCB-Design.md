@@ -29,6 +29,16 @@ _`2019-10-10` I've updated the PCB design, now its little smaller and also has t
 
 ## Parts needed for PCB
 
+[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[SMD button](http://s.click.aliexpress.com/e/5xBIqlWu)<br/>
+[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+[BSS138](http://s.click.aliexpress.com/e/rMmcWusg)<br/>
+[SMD 8x10.5 1000uF capacitor](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
+[DC connector](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
 |  R1  |  10K Ω   |  SMD 0805   |
