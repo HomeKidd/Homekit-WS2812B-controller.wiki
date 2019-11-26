@@ -31,7 +31,12 @@ _`2019-11-26` PCB design v2.0.x! This one is bigger and has holes screws, also t
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
 
-## PCB Design v2
+## PCB Design v2
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front_v2.0.2.png)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back_v2.0.2.png)
+
+**Download v2.0.x files from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_NeoPixel_v2.0.2.zip)!**
 
 ## Pinout
 
