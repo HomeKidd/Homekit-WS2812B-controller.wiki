@@ -28,15 +28,19 @@ _`2019-11-26` PCB design v2.0.x! This one is bigger and has holes screws, also t
 **Note:** _For controlling the LED strip, this module uses `GPIO3` (same pin as `RXD` on Wemos D1 Mini). If You are using Wemos D1 Mini or any ESP8266 board, you **must** have to use a logic level shifter. ESP8266 chips are using `3.3V` logic, but - reference to the WS2812B's datasheet - the LED strip's data line using `5V` logic with minimum of 3.5V. Without the logic level shifter the LED strip may not work properly or could be damaged!_
 
 
-![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
-![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
-
-## PCB Design v2
+## PCB Design v2.x.x
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front_v2.0.2.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back_v2.0.2.png)
 
 **Download v2.0.x files from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_NeoPixel_v2.0.2.zip)!**
+
+## PCB Design v1.0.0
+
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
+
 
 ## Pinout
 
