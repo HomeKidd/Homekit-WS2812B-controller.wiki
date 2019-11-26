@@ -20,14 +20,18 @@ These are the parts necessary for this project:
 
 I've designed a _simple_ PCB for ESP8266 boards.<br/>
 The board dimensions are 38mm x 26mm, and compatible with ESP-12E/F and ESP-07S boards.<br/><br/>
-_`2019-10-10` I've updated the PCB design, now its little smaller and also has two holes for M3 screws, also the power adaptor is hangs from the board (better for 3D printed case)!_<br/>
-_`2019-11-26` I've updated the PCB design to v2.0.x! This one is bigger and has holes screws, also the power adaptor is hangs from the board and now it has 5V output if needed!_<br/>
+
+_`2019-10-10` I've [updated](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip) the PCB design, now its little smaller and also has two holes for M3 screws, also the power adaptor is hangs from the board (better for 3D printed case)!_<br/>
+
+_`2019-11-26` PCB design v2.0.x! This one is bigger and has holes screws, also the power adaptor is hangs from the board and now it has 5V output if needed!_<br/>
 
 **Note:** _For controlling the LED strip, this module uses `GPIO3` (same pin as `RXD` on Wemos D1 Mini). If You are using Wemos D1 Mini or any ESP8266 board, you **must** have to use a logic level shifter. ESP8266 chips are using `3.3V` logic, but - reference to the WS2812B's datasheet - the LED strip's data line using `5V` logic with minimum of 3.5V. Without the logic level shifter the LED strip may not work properly or could be damaged!_
 
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_back.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pcb_front.png)
+
+## PCB Design v2
 
 ## Pinout
 
@@ -65,8 +69,6 @@ _`2019-11-26` I've updated the PCB design to v2.0.x! This one is bigger and has 
 
 ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
 
-
-#### For PCB manufacturing Gerber files can be downloaded from [here](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip).
 
 ------
 
