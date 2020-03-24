@@ -8,6 +8,8 @@
 
 These are the parts necessary for this project:
 <br/><br/>
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
 [Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)<br/>
