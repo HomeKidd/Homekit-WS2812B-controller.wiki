@@ -25,6 +25,18 @@ Also You can scan this HomeKit QR code:
 
 <br/>
 
+# LED pixel count
+
+The number of LEDs used can be changed using [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!
+LED count can be changed from 5 to 500 pixels in 5 step increments! Maximum number of LEDs are limited to 500! **After you've set up the desired LED count, You have to unplug and replug the power of the LED strip!**
+
+_**Note:** This feature is still in beta! It may not work properly!_
+ <br/> 
+
+</br>
+
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/LED_Count.PNG" width="350"> <br/> 
+
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
  <br/> 
 
