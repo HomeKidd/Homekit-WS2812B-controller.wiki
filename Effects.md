@@ -2,6 +2,10 @@
 
 ## WS2812B Effects
 
+Effects can be set via Eve app, but please note that its still beta! You can change effects values listed below. After turning off the LED strip the effects will be automatically turned off to its default state **Static**!
+
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812_effects_setup.PNG" width="350"> <br/> 
+
 * **0 - Static** - No blinking. Just plain old static light.
 * **1 - Blink** - Normal blinking. 50% on/off time.
 * **2 - Breath** - Does the "standby-breathing" of well known i-Devices. Fixed Speed.
