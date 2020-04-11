@@ -53,9 +53,9 @@
 * **45 - Fire Flicker** - Fire flickering effect. Like in harsh wind.
 * **46 - Fire Flicker (soft)** - Fire flickering effect. Runs slower/softer.
 * **47 - Fire Flicker (intense)** - Fire flickering effect. More range of color.
-* **48**
-* **49**
-* **50**
-* **51**
+* ~~**48**~~
+* ~~**49**~~
+* ~~**50**~~
+* ~~**51**~~
 * **52 - Circus Combustus** - Alternating white/red/black pixels running.
 *  **53 - Halloween** - Alternating orange/purple pixels running.
