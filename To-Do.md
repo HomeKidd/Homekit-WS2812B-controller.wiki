@@ -1,11 +1,11 @@
 # To Do List
 
-* Custom `Characteristic` for setting the number of LEDs within HomeKit
 * Add OTA support for Over-The-Air updates!
-* Add support for `Power on Behavior` Characteristic  </br>
-* Add support for `Transitions` Characteristic  </br>
-* Add support for WS2812B FX ... just because some of these LED Strip effects looks pretty sick! 🤓 </br>
+* Add support for `Power on Behavior` Characteristic _(partly done)_ </br>
+* Add support for `Transitions` Characteristic _(partly done)_  </br>
+* ~~Add support for WS2812B FX ... just because some of these LED Strip effects looks pretty sick! 🤓~~ </br>
 * ~~Add support for saving state in case of power outage~~ </br>
+* ~~Custom `Characteristic` for setting the number of LEDs within HomeKit~~
 * More... </br>
 
 
