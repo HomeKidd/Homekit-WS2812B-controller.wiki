@@ -27,13 +27,13 @@ With esptool.py installed on your computer, you can easily flash your ESP8266 bo
 ### Bin Files
 
 
-At first you need to download three bin files [rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin), [blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin) and [ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.2/ledstrip.bin). The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
+At first you need to download three bin files [rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin), [blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin) and [the latest release](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases). The rboot.bin contains the bootloader for the ESP8266 and the blank_config.bin in just a blank config file and ledstrip.bin contains the firmware. Now connect your device to your FTDI adapter in flash-mode.
 
 #### Mirror links: <br/>
 ![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/HomeKidd/Homekit-WS2812B-controller?color=yellow&label=Latest%20Release)<br/>
 [rboot.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/rboot.bin)<br/>
 [blank_config.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.1/blank_config.bin)<br/>
-[ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases/download/v1.0.2/ledstrip.bin)<br/>
+[ledstrip.bin](https://github.com/HomeKidd/Homekit-WS2812B-controller/releases)<br/>
 <br/>
 <br/>
 
