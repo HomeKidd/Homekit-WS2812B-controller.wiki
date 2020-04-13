@@ -8,7 +8,7 @@
 
 Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK9822 and SK6812 are not supported!** Read More about Addressable LED strip variants [here](http://www.thesmarthomehookup.com/the-complete-guide-to-selecting-individually-addressable-led-strips/)!
 
-❗️❗️**There are FAKE WS28xx strips from China so I highly recommend to order from well known Sellers like [BTF-Lighting](http://s.click.aliexpress.com/e/OKwJeTQ)**❗️❗️
+**❗️❗️There are FAKE WS28xx strips from China so I highly recommend to order from well known Sellers like [BTF-Lighting](http://s.click.aliexpress.com/e/OKwJeTQ)❗️❗️**
 
 ![](http://www.thesmarthomehookup.com/wp-content/uploads/2019/08/General-Chart.jpg)
 
