@@ -8,6 +8,9 @@
 
 Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK9822 and SK6812 are not supported!** Read More about Addressable LED strip variants [here](http://www.thesmarthomehookup.com/the-complete-guide-to-selecting-individually-addressable-led-strips/)!
 
+❗️❗️**There are FAKE WS28xx strips from China so I highly recommend to order from well known Sellers like [BTF-Lighting](http://s.click.aliexpress.com/e/OKwJeTQ)**❗️❗️
+
+![](http://www.thesmarthomehookup.com/wp-content/uploads/2019/08/General-Chart.jpg)
 
 ## Basic information
 
@@ -16,6 +19,7 @@ Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK982
 <br/>
 
 * WS2812B LEDs are have _much higher power usage_ over a certain distance - **18 Watts max** (~3.5 Amps @ 5V for 60 LED / meter strips) **per meter!** The max rating is assuming all the LEDs are on full white, usually the actual current for colorful design is about 1/3 to 1/2 the max current. **A good power supply such as a 5V 10A supply is key!** For 5 meters of 30 LED/meter strip the recommended power supply is DC5V 10A!
+![](http://www.thesmarthomehookup.com/wp-content/uploads/2019/08/WhiteSK.jpg)
 <br/>
 <br/>
 
