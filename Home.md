@@ -10,14 +10,16 @@ Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK982
 
 
 ## Basic information
-***
 
+* The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and cannot be changed. On some ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms.
+<br/>
+<br/>
 
 * WS2812B LEDs are have _much higher power usage_ over a certain distance - **18 Watts max** (~3.5 Amps @ 5V for 60 LED / meter strips) **per meter!** The max rating is assuming all the LEDs are on full white, usually the actual current for colorful design is about 1/3 to 1/2 the max current. **A good power supply such as a 5V 10A supply is key!** For 5 meters of 30 LED/meter strip the recommended power supply is DC5V 10A!
 <br/>
 <br/>
 
-* **Maximum number of LEDs are limited to 300 LEDs.** This could be 10 meters of length using 30 LED/meter WS2812B strips. Below that number any length everything should work properly! <br/>
+* **Maximum number of LEDs are limited to 500 LEDs.** This could be 10 meters of length using 30 LED/meter WS2812B strips. Below that number any length everything should work properly! <br/>
 <br/>
 <br/>
 
@@ -27,9 +29,6 @@ Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK982
 <br/>
 <br/>
 
-* The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and cannot be changed. On some ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms.
-<br/>
-<br/>
 
 [![](http://img.youtube.com/vi/TG9xq7ith0k/0.jpg)](http://www.youtube.com/watch?v=TG9xq7ith0k "Demo Video")
 
