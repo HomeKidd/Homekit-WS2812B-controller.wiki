@@ -4,6 +4,12 @@
 [![Instagram URL](https://img.shields.io/twitter/url/https/www.instagram.com/homekidd?label=Follow&logo=instagram&style=social)](https://www.instagram.com/homekidd) [![FaceBook URL](https://img.shields.io/twitter/url/https/www.facebook.com/HomeKiid?label=Like&logo=facebook&style=social)](https://www.facebook.com/HomeKiid) [![YouTube URL](https://img.shields.io/twitter/url/https/www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA?label=Follow&logo=youtube&style=social)](https://www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA)
 ------
 
+# DIY Light
+
+You can buy everything in one package like [this](https://s.click.aliexpress.com/e/_dYij9dM) DIY kit!
+
+![](https://ae01.alicdn.com/kf/H70e67ed17f5d42b8bd268cb82e6ca4c37.jpg)
+
 ## Supported LED strips
 
 Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK9822 and SK6812 are not supported!** Read More about Addressable LED strip variants [here](http://www.thesmarthomehookup.com/the-complete-guide-to-selecting-individually-addressable-led-strips/)!
