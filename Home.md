@@ -20,7 +20,7 @@ Currently only WS2812B, WS2812B ECO and WS2813 LED strips are supported! **SK982
 
 ## Basic information
 
-* The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and cannot be changed. On some ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms.
+* The WS2812B i2s library uses hardware I2S, so output pin is `GPIO3` and **cannot be changed**. On ESP8266 such as the Wemos D1 mini, `GPIO3` is the same pin used for serial comms, so (currently) **serial is not available** for debugging!
 <br/>
 <br/>
 
