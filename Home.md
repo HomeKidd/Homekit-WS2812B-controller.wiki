@@ -8,7 +8,7 @@
 
 You can buy everything in one package like [this](https://s.click.aliexpress.com/e/_dYij9dM) DIY kit!
 
-![](https://ae01.alicdn.com/kf/H70e67ed17f5d42b8bd268cb82e6ca4c37.jpg)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/homekid_lamp.jpg)
 
 ## Supported LED strips
 
