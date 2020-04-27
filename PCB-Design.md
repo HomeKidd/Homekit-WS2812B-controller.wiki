@@ -1,6 +1,11 @@
 
 ## ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** 10pcs PCB for 2$ only! ❗️❗️❗️
 
+# Schematic
+
+The basic schematic:
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Képernyőfotó%202020-04-27%20-%2010.20.28.png)
 
 ## Parts
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/><br/>
