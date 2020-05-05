@@ -7,13 +7,22 @@ The basic schematic:
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Képernyőfotó%202020-04-27%20-%2010.20.28.png)
 
+## Tools
+
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
+[Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/H4c054335da7d4a5a8981a0c703e1d062l.jpg_350x350.jpg)
+
 ## Parts
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/><br/>
 
 
 These are the parts necessary for this project:
 <br/><br/>
-[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
