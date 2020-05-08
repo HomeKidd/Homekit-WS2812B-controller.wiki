@@ -9,9 +9,7 @@
 * Baud rate 115200
 * Flash size 4MB _(megabyte)_ or 32mbit _(megabit)_ _(depending on your module)_
 * Flash Mode DIO _(or QIO, depending on your module)_
-* 0x0000 rboot.bin
-* 0x1000 blank_config.bin
-* 0x2000 ledstrip.bin _(or main.bin)_
+* File: ledstrip.bin _(or main.bin)_
 * 40MHz
 
 ## MacOS
