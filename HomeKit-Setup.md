@@ -26,8 +26,6 @@ Also You can scan this HomeKit QR code:
 <img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812b_qrcode.png" width="200"> <br/>
 
 <br/>
-
-
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
  <br/> 
 
@@ -38,7 +36,7 @@ The original Eve Light strip supports these two characteristics. With Transition
 
 With Power Behaviour you can change default color when the LED strip turn on! By default it is set to `Last Used Color`, so when you turn off the LED strip it will **always** remember the last color you used! When set to `Default White`, each time you turn off the LED strip, color will go back to White!
 
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Eve_settings.PNG" width="350"> <br/> 
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Eve_settings.PNG" width="1050"> <br/> 
 
 # LED pixel count
 
