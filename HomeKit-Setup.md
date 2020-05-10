@@ -2,12 +2,14 @@
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
 You must configure wifi network before adding the accessory to HomeKit. To configure Wi-Fi settings, device generates its own Wi-Fi in AP mode. You must connect to it in order to setup your Wi-Fi network.  <br/>  <br/>  Simply take your iOS device, go to Setting -> Wi-Fi, and search for an SSID called **`HomeKid-`** followed by the module's MAC address and connect to it. For security reasons the AP is **password protected**!  <br/>  <br/> 
 ### Default AP password: _`12345678`_ 
- <br/>   Wait a few seconds until a web appears showing you all Wi-Fi networks that the device has found. Select yours, and enter password then click the **_Join button_**! The module will try to connect the selected Wi-Fi network, this will take a couple of seconds.  <br/>
+ <br/>   Wait a few seconds until a web appears showing you all Wi-Fi networks that the device has found. Select yours, and enter password!
+
+**After that you can add the exact number of LEDs in your LED strip! Enter a number from 1 to 500!** Then click the **_Join button_**! The module will try to connect the selected Wi-Fi network, this will take a couple of seconds.  <br/>
 
 _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by holding the Reset button for 10sec_
  <br/> 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Dehumidifier/raw/master/images/XS-SpaceGray-P-2.PNG" width="350"> <br/> 
+<img src="https://raw.githubusercontent.com/HomeKidd/Homekit-WS2812B-controller/master/Images/ws2812_wifi_setup.PNG" width="350"> <br/> 
 
 # HomeKit Setup
 
@@ -29,12 +31,21 @@ Also You can scan this HomeKit QR code:
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
  <br/> 
 
+
+# Transitions and Power Behaviour
+
+The original Eve Light strip supports these two characteristics. With Transitions you can change the speed of the LED strip when using [WS2812FX Effects](https://github.com/HomeKidd/Homekit-WS2812B-controller/wiki/Effects)! Setting it to `Quick` will disable fading in/out and it will quickly turn on!
+
+With Power Behaviour you can change default color when the LED strip turn on! By default it is set to `Last Used Color`, so when you turn off the LED strip it will **always** remember the last color you used! When set to `Default White`, each time you turn off the LED strip, color will go back to White!
+
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Eve_settings.PNG" width="350"> <br/> 
+
 # LED pixel count
 
-The number of LEDs used can be changed using [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!
-LED count can be changed from 5 to 500 pixels in 5 step increments! Maximum number of LEDs are limited to 500! **After you've set up the desired LED count, You have to unplug and replug the power of the LED strip!**
+**No longer supported since v2.1.x release setting up LED count moved to Wi-fi settings!** 😄 
 
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/LED_Count.PNG" width="350"> <br/> 
+~~The number of LEDs used can be changed using [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!
+LED count can be changed from 5 to 500 pixels in 5 step increments! Maximum number of LEDs are limited to 500! After you've set up the desired LED count, You have to unplug and replug the power of the LED strip!~~
 
 _**Note:** This feature is still in beta! It may not work properly!_
  <br/> 
