@@ -26,6 +26,7 @@ Also You can scan this HomeKit QR code:
 <img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/ws2812b_qrcode.png" width="200"> <br/>
 
 <br/>
+
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured). After successful pairing the LED strip will flashing white 3 times!_
  <br/> 
 
