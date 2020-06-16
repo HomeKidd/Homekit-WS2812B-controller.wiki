@@ -54,6 +54,40 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_NeoPixel_v3_.png)
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/IMG_2827.jpg)
 
+### Parts needed
+
+[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[Tactile Button](http://s.click.aliexpress.com/e/5xBIqlWu)<br/>
+[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+[SN74AHCT125N](http://s.click.aliexpress.com/e/rMmcWusg)<br/>
+[SMD 10.5x10.5 1000uF capacitor](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
+[DC connector](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[3 Pin screw terminal](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[Fuse holder](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[Fuse](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  470 Ω   |  SMD 0805   |
+|  C1   | 100nF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C4   |  16V 1000uF   |  SMD 10x10   |
+|  U2   |  AMS1117-3.3   |  SOT223   |
+|  U1   |  SN74AHCT125N   |  SOIC-14   |
+|  F1   |  BLX-A Fuse holder   |  5x20mm   |
+|  DC_IN   |  DC adapter   |  5.5x2.1mm jack   |
+|  Button   |  Tactile Button   |  THT 6x6x14mm   |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  LED   |  JST 3 pin female  | WS2812b connector   |
+|  LED   |  KF3.96-3P  | screw terminal   |
+
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=3543687) using this link!** ❗️❗️❗️
 
 ## PCB Design v2.x.x
 
@@ -73,7 +107,7 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 
 ![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/pinout.jpg)
 
-## Parts needed for PCB
+## Parts needed for PCB v1.x.x
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
@@ -104,6 +138,7 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 |  WS2812B   |  JST 3 pin female  | WS2812b connector   |
 
 ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=3543687) using this link!** ❗️❗️❗️
+
 
 
 ------
