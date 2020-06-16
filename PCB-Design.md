@@ -57,17 +57,18 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 ### Parts needed
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[ESP-01S (1MB flash)](http://s.click.aliexpress.com/e/_dVpczvG)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [Tactile Button](http://s.click.aliexpress.com/e/5xBIqlWu)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[SN74AHCT125N](http://s.click.aliexpress.com/e/rMmcWusg)<br/>
+[SN74HCT125N](http://s.click.aliexpress.com/e/_dS1qzkw)<br/>
 [SMD 10.5x10.5 1000uF capacitor](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
 [DC connector](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
-[3 Pin screw terminal](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
-[Fuse holder](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
-[Fuse](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[3 Pin screw terminal](http://s.click.aliexpress.com/e/_dTfgkpY)<br/>
+[Fuse holder](http://s.click.aliexpress.com/e/_dYS2JQe)<br/>
+[Fuse](http://s.click.aliexpress.com/e/_d81SmjG)<br/>
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
