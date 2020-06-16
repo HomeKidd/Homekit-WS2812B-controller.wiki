@@ -28,7 +28,8 @@ These are the parts necessary for this project:
 
 [USB TTL adapter](http://s.click.aliexpress.com/e/D43l1Z3w)<br/>
 [NodeMCU](http://s.click.aliexpress.com/e/bnbID3I0) or [Wemos D1 Mini](http://s.click.aliexpress.com/e/cNs6B9UU)<br/>
-[Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)<br/>
+~~[Logic level converter from 3.3V to 5V](http://s.click.aliexpress.com/e/32VWFbbi)~~<br/>
+[Logic level converter IC](http://s.click.aliexpress.com/e/32VWFbbi)<br/>
 [WS2812B LED strip](http://s.click.aliexpress.com/e/OKwJeTQ)<br/>
 [JST 3 pin female connector](http://s.click.aliexpress.com/e/C8ZBRHjE)<br/>
 [5V 2-10A power supply v1](http://s.click.aliexpress.com/e/bLcZqMhE) or [5V 2-10A power supply v2](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
@@ -38,18 +39,20 @@ These are the parts necessary for this project:
 
 I've designed a _simple_ PCB for ESP8266 boards.<br/>
 
-
 _`2019-10-10` I've [updated](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_WS2812B_Controller.zip) the PCB design, now its little smaller and also has two holes for M3 screws, also the power adaptor is hangs from the board (better for 3D printed case)!_<br/>
 
 _`2019-11-26` PCB design v2.0.x! This one is bigger and has holes screws, also the power adaptor is hangs from the board and now it has 5V output if needed!_<br/>
 
-_`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_Driver.html) is here! With the latest Logic Level Converter IC recommended in [Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/the-magic-of-neopixels), support for ESP12, ESP07 and **ESP-01S** (1MB flash version!), screw terminal, onboard fuse 😄 _<br/>
+_`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_Driver.html) is here! With the latest Logic Level Converter IC recommended in [Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/the-magic-of-neopixels), support for ESP12, ESP07 and **ESP-01S** (1MB flash version!), screw terminal, onboard fuse_ <br/>
 
 **Note:** _For controlling the LED strip, this module uses `GPIO3` (same pin as `RXD` on Wemos D1 Mini). If You are using Wemos D1 Mini or any ESP8266 board, you **must** have to use a logic level shifter. ESP8266 chips are using `3.3V` logic, but - reference to the WS2812B's datasheet - the LED strip's data line using `5V` logic with minimum of 3.5V. Without the logic level shifter the LED strip may not work properly or could be damaged!_
 
 ## PCB Design v3.x.x
+**You can order PCBs or download the files from [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_Driver.html)!**
 
-/><a href="https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_Driver.html"><img src="https://www.pcbway.com/project/img/images/frompcbway.png" alt="PCB from=From pcbway"=Pcbway" /></a>
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Homekid_NeoPixel_v3.png)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/HomeKid_NeoPixel_v3_.png)
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/IMG_2827.jpg)
 
 
 ## PCB Design v2.x.x
