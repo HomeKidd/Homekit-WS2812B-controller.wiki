@@ -88,6 +88,48 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 |  LED   |  JST 3 pin female  | WS2812b connector   |
 |  LED   |  KF3.96-3P  | screw terminal   |
 
+### USB Type-C v3.1.0
+
+This is the same PCB as v3.0.3, but instead of having a DC Plug (and fuse holder) it has an USB Type-C connector that supports powering up to 3Amps! Maximum USB Type-C output is 3A, which is ideal for about 50-60 LEDs _(without brightness loss)_!
+
+_**Note:To take advantage of USB Type-C 1.5A and 3A your Type-C cable and Type-C charger MUST support 3A! Without that you'll be limited to 500mA which is NOT suitable for driving WS2812B strips!**_
+
+**[USB Type-C 3A cables](http://s.click.aliexpress.com/e/_dZP6i72)**<br/>
+**[USB Type-C 3A chargers)](http://s.click.aliexpress.com/e/_dWkTJE4)**<br/>
+
+[ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
+[ESP-01S (1MB flash)](http://s.click.aliexpress.com/e/_dVpczvG)<br/>
+[SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
+[SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
+[AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
+[Tactile Button](http://s.click.aliexpress.com/e/_d9EDTvG)<br/>
+[2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
+[SN74HCT125N](http://s.click.aliexpress.com/e/_dS1qzkw)<br/>
+[SMD 10.5x10.5 1000uF capacitor](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
+[DC connector](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[USB Type-C 6P connector](http://s.click.aliexpress.com/e/_d7CTRp2)<br/>
+
+|  Prefix |     Value     |    Package    |
+|  -------------  |  -------------  |  -------------  |
+|  R1  |  10K Ω   |  SMD 0805   |
+|  R2   |  10K Ω   |  SMD 0805   |
+|  R3   |  5.1K Ω   |  SMD 0805   |
+|  R4   |  5.1K Ω   |  SMD 0805   |
+|  R5   |  470 Ω   |  SMD 0805   |
+|  C4   | 100nF   |  SMD 0805   |
+|  C3   |  10uF   |  SMD 0805   |
+|  C2   |  10uF   |  SMD 0805   |
+|  C1   |  16V 1000uF   |  SMD 10x10   |
+|  U1   |  AMS1117-3.3   |  SOT223   |
+|  U2   |  SN74AHCT125N   |  SOIC-14   |
+|  Button   |  Tactile Button   |  THT 6x6x14mm   |
+|  Serial   |  2.54mm 4P header   | (optional)   |
+|  -   |  USB Type-C  | female 6 pin   |
+|  -   |  KF3.96-3P  | screw terminal   |
+
+
+https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_USB_Type_C_Driver.html
+
 ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=3543687) using this link!** ❗️❗️❗️
 
 ## PCB Design v2.x.x
