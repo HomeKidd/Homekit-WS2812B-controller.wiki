@@ -95,7 +95,9 @@ This is the same PCB as v3.0.3, but instead of having a DC Plug (and fuse holder
 _**Note:To take advantage of USB Type-C 1.5A and 3A your Type-C cable and Type-C charger MUST support 3A! Without that you'll be limited to 500mA which is NOT suitable for driving WS2812B strips!**_
 
 **[USB Type-C 3A cables](http://s.click.aliexpress.com/e/_dZP6i72)**<br/>
-**[USB Type-C 3A chargers)](http://s.click.aliexpress.com/e/_dWkTJE4)**<br/>
+**[USB Type-C 3A chargers](http://s.click.aliexpress.com/e/_dWkTJE4)**<br/>
+
+**You can order USB Type-C version of PCB or download the files from [here](https://www.pcbway.com/project/shareproject/Apple_HomeKit_ESP8266_WS2812FX_USB_Type_C_Driver.html)!**
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [ESP-01S (1MB flash)](http://s.click.aliexpress.com/e/_dVpczvG)<br/>
