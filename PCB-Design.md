@@ -92,7 +92,7 @@ _`2020-06-16` [PCB Design V3.x.x](https://www.pcbway.com/project/shareproject/Ap
 
 This is the same PCB as v3.0.3, but instead of having a DC Plug (and fuse holder) it has an USB Type-C connector that supports powering up to 3Amps! Maximum USB Type-C output is 3A, which is ideal for about 50-60 LEDs _(without brightness loss)_!
 
-_**Note:To take advantage of USB Type-C 1.5A and 3A your Type-C cable and Type-C charger MUST support 3A! Without that you'll be limited to 500mA which is NOT suitable for driving WS2812B strips!**_
+_**Note:To take advantage of USB Type-C 1.5A and 3A your Type-C cable and Type-C charger MUST support 3A! Without that you'll be limited to 500mA which is NOT suitable for driving WS2812B strips! Also i'm NOT tested the Type-C version, because I have DC power supplies everywhere 😄**_
 
 **[USB Type-C 3A cables](http://s.click.aliexpress.com/e/_dZP6i72)**<br/>
 **[USB Type-C 3A chargers](http://s.click.aliexpress.com/e/_dWkTJE4)**<br/>
