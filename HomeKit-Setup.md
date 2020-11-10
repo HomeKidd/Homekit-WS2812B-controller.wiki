@@ -39,6 +39,12 @@ With Power Behaviour you can change default color when the LED strip turn on! By
 
 <img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/Eve_settings.PNG" width="1050"> <br/> 
 
+
+# Adaptive Lighting
+
+Adaptive Lighting can adjust the color temperature automatically throughout the day.  **This feature is not open source and only available for MFi licensees!** Due to that, this feature is currently not available and will not be available until someone reverse engineer it! Hopefully [Eve Light Strip](https://www.evehome.com/en/eve-light-strip) supports it since 2020. October so maybe possible to figure out how this works 😄  
+
+
 # LED pixel count
 
 **No longer supported since v2.1.x release setting up LED count moved to Wi-fi settings!** 😄 
