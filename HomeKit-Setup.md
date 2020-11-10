@@ -50,7 +50,7 @@ Last On indicated when the Light Strip was last active and On For shows you the 
 
 _**Note:** Currently the current time is set via SNTP task running every minute, but the Timezone / DST cannot be adjusted currently so its maybe off! Also on first boot - until the Time task runs - maybe wring time or nothing showing up! Don't worry, its normal_ 😄 
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Irrigation-System-Eve-Aqua/raw/main/images/homddekid_aqua.PNG" width="350"> <br/>
+<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/on_for_last_on.PNG" width="700"> <br/>
 
 
 # LED pixel count
