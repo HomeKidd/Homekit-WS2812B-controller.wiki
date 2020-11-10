@@ -44,6 +44,14 @@ With Power Behaviour you can change default color when the LED strip turn on! By
 
 Adaptive Lighting can adjust the color temperature automatically throughout the day.  **This feature is not open source and only available for MFi licensees!** Due to that, this feature is currently not available and will not be available until someone reverse engineer it! Hopefully [Eve Light Strip](https://www.evehome.com/en/eve-light-strip) supports it since 2020. October so maybe possible to figure out how this works 😄  
 
+# On For / Last On
+
+Last On indicated when the Light Strip was last active and On For shows you the time how long the Light Strip is turned on for. 
+
+_Currently the current time is set via SNTP task running every minute, but the Timezone / DST cannot be adjusted currently so its maybe off! Also on first boot - until the Time task runs - maybe wring time or nothing showing up! Don't worry, its normal_😄 
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Irrigation-System-Eve-Aqua/raw/main/images/homddekid_aqua.PNG" width="350"> <br/>
+
 
 # LED pixel count
 
